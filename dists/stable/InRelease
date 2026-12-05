@@ -1,0 +1,51 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: all amd64
+Codename: stable
+Components: main
+Date: Sat, 05 Dec 2026 18:38:32 +0000
+Description: hibr, a small, fast shell
+Label: hibr
+Origin: hibr
+Suite: stable
+MD5Sum:
+ c2801e80acba44c950425e424e4a3472             2377 Release
+ 0492f68a453fa494d2e9dc2c04985fe0             6618 main/binary-all/Packages
+ 9e825d4ee39702bdc877e8225565c4df             2295 main/binary-all/Packages.gz
+ bd2a061fc720a4f1bbb8df76fe9ab854            46931 main/binary-amd64/Packages
+ 0c8419906614050dbdd7b8c6878b4b26            11971 main/binary-amd64/Packages.gz
+SHA1:
+ 46af851c4275612bcf378595c82d10266ee195d5             2377 Release
+ 02e7048d558c1bc5a8a1af9f1a45be0b4a16ac6b             6618 main/binary-all/Packages
+ 8f8eaf750a81504069f072aed67f5d05c6c15812             2295 main/binary-all/Packages.gz
+ 6b6f8d8ce2ecaa8f997eda5e58b49800e3571616            46931 main/binary-amd64/Packages
+ 9b9149303e98bcf43f5fff78aa17df5d31170abe            11971 main/binary-amd64/Packages.gz
+SHA256:
+ 1b77f73e4f4159820a9a214caec17e9dc438be0d1431ddf7ca700d7e49998dd3             2377 Release
+ 21169397341b8b6bab465101bd7b503951f4397fc080a32f665b7dd6a46a693e             6618 main/binary-all/Packages
+ 37c5b8b747349b407dd02e3bee72796efd635850b381364481d47c395e011ae6             2295 main/binary-all/Packages.gz
+ d3a13196ea395e29da41070d7d0a26b7383e063261a485e56181a338563820bd            46931 main/binary-amd64/Packages
+ b8c3979fdaa9c0be7d36f16be3e97e9d787f506ee2e737ecd78715bdf8597de7            11971 main/binary-amd64/Packages.gz
+SHA512:
+ c51a2ae7c59389e085190a00a5f7a1096c9a5ab27a2633079fae5be1b57735b90a9fecf9f69c1dcb9be11592523d2d08ef7ab26b6ce3f538e629f58c66621ce7             2377 Release
+ 45c9e8d8683f714161b00982704da452287501e1dc2cccf20b4b3e0551827783c2ad7e005c12593a17f0ccd1e252a65dd002942ae8abfaa30e08eeb70f79ca67             6618 main/binary-all/Packages
+ 81921f0fe423f09a46df27bc0030eef37cd5453ac1f97feb0a3287d85558a6a0d541a0a3251b199002d5eec404a868687b6f43ad204a20faed8bebaea199c41c             2295 main/binary-all/Packages.gz
+ dc7e0f534603b3b88b14924349369a23424af3b7f1415d351d76eab3845c8ed2b8a402b438dfa1ef0e718dc87c529a6cf9253a53ef4d905961bf009d86a55679            46931 main/binary-amd64/Packages
+ d1a9d4a55be8a542d673dbd6d1bdb59483317dd79586ac83afabd73b98f86723c2ed1974019a01457a5c523b7d9562a664c1890c0e07e38d68e5667ce09b8dfb            11971 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEoePKeIqPsCBS2iK0EwNb4bFnRDEFAmsUWigACgkQEwNb4bFn
+RDGGsA/+LLHi8QM5rM43sNJx4Sd895gLJ2UfihFESBIPNGXK9q/8L3dAszvIhM+J
+cT9qzh1MS8IAHEVC455N+C/by4tWEma+3bbX6XVR/XNSt3seKOfaJt4qcGx4CY2X
+kusCOn3RAXZ0FbNYsh3w3tBTyFpTCPi+PZu3lcBugOzudmQeUJIPVk61pdfMlqsU
+7vdcqRWOymtedcIifn7v7tpnMcVnqXU7rxnxZATgRWAVvloTHHmXTwz4ZW+PuMWp
+KrnBjav8WMtmPMqREhZaZkClEP5MTURN7UhXLgcoZ+3c5rDH2qaFnWwBtHCgw3y6
+xPAMittHAX76MWvSbIVqzJ9SWw0KgVfKOhLnTPCucaNwkxUJ1ZdDGlM7oIdpOtP6
+WUzLRQimZQONoJV3+bTN3D9+LCgX2HvEezHqIs/S1sxJRxWrmZAF+Cfe1bgi7sVP
+dUKU5HeuBnnRiIED6Wer4vlbFt3CgrnvBAMdUH1tA1pyg0VHLwVrqrJgT5D5wuG/
+Lc0dAJmZU9HS5SQTmuYwa/4NlOshVT1O3PA3xsYpwLGZfI6JQMaYWaW0PNVyCtJ0
+Z5SNfkOwOYJR6P4qAPvvTYF88onExQHJf+foLYpNfapkt+1LU3KWvGNkNy6CJ2d1
+xhzb95w3BrB1MyWdEq6LHAczI3amLyB4WcjjIQrrfh5NYooXT9M=
+=Bki9
+-----END PGP SIGNATURE-----
