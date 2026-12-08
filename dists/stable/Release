@@ -1,0 +1,32 @@
+Architectures: all amd64
+Codename: stable
+Components: main
+Date: Tue, 08 Dec 2026 17:18:49 +0000
+Description: hibr, a small, fast shell
+Label: hibr
+Origin: hibr
+Suite: stable
+MD5Sum:
+ a651f780470d8235f34e26d5ea5ddf14             2377 Release
+ 0492f68a453fa494d2e9dc2c04985fe0             6618 main/binary-all/Packages
+ 9e825d4ee39702bdc877e8225565c4df             2295 main/binary-all/Packages.gz
+ d1e72dc3ba62294c3352ab665026cd23            48046 main/binary-amd64/Packages
+ be3bf6da47df736dd643ca88dbde36a7            12424 main/binary-amd64/Packages.gz
+SHA1:
+ 5d3d307ca9ad2759e0cbe479fca11ba71f4bab01             2377 Release
+ 02e7048d558c1bc5a8a1af9f1a45be0b4a16ac6b             6618 main/binary-all/Packages
+ 8f8eaf750a81504069f072aed67f5d05c6c15812             2295 main/binary-all/Packages.gz
+ f010255d79bfbefe60ece584dd39a336979a84e0            48046 main/binary-amd64/Packages
+ 306fedb4b9a424e025a9f0bc9a33fefd4ea09055            12424 main/binary-amd64/Packages.gz
+SHA256:
+ 5567be7390f9cf573cc7f8ef286633fb160becff9e2d44aa141eee17aa94892c             2377 Release
+ 21169397341b8b6bab465101bd7b503951f4397fc080a32f665b7dd6a46a693e             6618 main/binary-all/Packages
+ 37c5b8b747349b407dd02e3bee72796efd635850b381364481d47c395e011ae6             2295 main/binary-all/Packages.gz
+ 943bf8e8efc217deec57d732a9619436c2ae01991344da173bc2f00690d1cda2            48046 main/binary-amd64/Packages
+ a8a7aa0e2380409fc00758a1553e2dc538181fe3ea09308f7e38860a096544e7            12424 main/binary-amd64/Packages.gz
+SHA512:
+ 5a2bbb812c483b45f72725672aaf1476929121dc60b6dd11182c0f2bab5dbf887bd48238a6d5e3d13dc92b5e054ad096610eb6f97d156fde8cd9f581a2911e31             2377 Release
+ 45c9e8d8683f714161b00982704da452287501e1dc2cccf20b4b3e0551827783c2ad7e005c12593a17f0ccd1e252a65dd002942ae8abfaa30e08eeb70f79ca67             6618 main/binary-all/Packages
+ 81921f0fe423f09a46df27bc0030eef37cd5453ac1f97feb0a3287d85558a6a0d541a0a3251b199002d5eec404a868687b6f43ad204a20faed8bebaea199c41c             2295 main/binary-all/Packages.gz
+ 0bb62b74a23028b0ed89121d7f61741fa033866699d17c994c6c2866c4ff348f0b67cf056d627bdbb79b709f7c83bee184d055f060e784be4cc3addf9b93229b            48046 main/binary-amd64/Packages
+ ec5666a3c900a2df4c133923576500159748f3804b64a47635f08ed3d123018309c6f8635925cfc953dcf5c7e0c28bd4c1c15e009e71247eaa2c4f2a046bd8a5            12424 main/binary-amd64/Packages.gz
