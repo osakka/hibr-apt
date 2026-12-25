@@ -928,6 +928,29 @@ Description: layer-2 mesh VPN engine for hibr, with post-quantum handshakes
  scripts, longwire and longwire-switchboard, come from hibr's catalogue:
  `catalogue install cli/longwire cli/longwire-switchboard`.
 
+Package: longwire
+Version: 0.5.86-1~deb13
+Architecture: amd64
+Maintainer: osakka <osakka@gmail.com>
+Installed-Size: 1732
+Depends: libc6 (>= 2.38), hibr (>= 0.99.570)
+Recommends: ca-certificates, pkexec | policykit-1, iproute2
+Suggests: acl, nftables, systemd-resolved, qrencode
+Section: net
+Priority: optional
+Filename: pool/main/l/longwire/longwire_0.5.86-1~deb13_amd64.deb
+Size: 538542
+SHA256: 84f3a3b9546dff58b914227bb77f42eedc1d5c6b319e14673a1fc854152a6400
+Description: layer-2 mesh VPN engine for hibr, with post-quantum handshakes
+ longwire joins sites, and single machines, into one Ethernet segment over
+ the Internet. You dial a number; a tiny switchboard introduces two nodes,
+ they punch through their NATs and talk directly, and the switchboard drops
+ out of the data path. The handshake is hybrid X25519 and ML-KEM-768.
+ .
+ This package is the engine (a hibr module) and the launchers. The two
+ scripts, longwire and longwire-switchboard, come from hibr's catalogue:
+ `catalogue install cli/longwire cli/longwire-switchboard`.
+
 Package: wiretap
 Version: 0.8.11-1~deb13
 Architecture: amd64
