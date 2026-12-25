@@ -2,9 +2,9 @@ Origin: hibr
 Label: hibr
 Suite: debian-12
 Codename: debian-12
-Date: Fri, 25 Dec 2026 21:47:36 +0000
+Date: Fri, 25 Dec 2026 22:32:01 +0000
 Architectures: all amd64
 Components: main
 SHA256:
  980c54d9e7b56e79fbcab051455509778fe3433da92ef2bc7a5b1f13c7f4494c             7175 main/binary-all/Packages
- e393bcafbc0cb6854c12692e4433dcdd7f534ed9adce65826eaa91b19e35c854            61091 main/binary-amd64/Packages
+ f20bbbf8e1ccddd319d50033b96f1bf59efac1233730986d70a702df473a8958            61091 main/binary-amd64/Packages
