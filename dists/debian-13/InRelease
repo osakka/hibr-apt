@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: hibr
+Label: hibr
+Suite: debian-13
+Codename: debian-13
+Date: Fri, 25 Dec 2026 03:01:48 +0000
+Architectures: all amd64
+Components: main
+SHA256:
+ 064a4616ffd467f2812e734e8172be0ba6556e50921fbbc40b3b46126ab0c425             7175 main/binary-all/Packages
+ 44a3a7a59502f86adc505dae96c2092860fcb44ebd249c3651d97b6fa50cbe78            57196 main/binary-amd64/Packages
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAEBCAA5FiEEe5XHiSLI+l77iVdhtooj9iG2PisFAmst3J0bFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMiwyAAoJELaKI/Yhtj4rndYP/0YaMJq2rOZ8acyZ6wVI
+OSCjY3V39LRYXf4M5y89qup6ina10HBHIW2Wv1ZDgIUgh8P6IX9vVRwq232WraJh
+j0pf8xQwSsD7P0gcJLNMeVRotVe0WDIA7S34fQHzWWyNi8ylM/hDr3zySrBBvlTS
+Z7rQMfAoYZvcv5Y/VawcFRpSDTa1V8rFikY9i0xPnEllkM6y5yf7pq7Cr+tC68Dj
+/A7iURBuIj1rF9jj74JanQ0DaTHGXS2gUi7DFPPdW0NwA7Sg0zT+24pAIa2v7v7G
+TaHOTz7uxGPPdwmnsB3pm4Z93QQEF4Wp5bMNivlQiWnuJYn26MIQDpxLNfLn4+KG
+9mm01eo5bOdNr+cezptwVXO6YKfgeNBqSBqYZp0v9BzoRctUmrZh+Qty2Ef3IXfg
+CZ1w5b8R8m+aoaMUKAums/vJXhmUXm/a3Hga8eku1XTUgapefpAhFxSV04Z70XKC
+rg+wDvyfZiLbUFGIRdfvoaLu8+hQkoBQmfkTSxXg8lnwaz0sQIj7K7qtDA5C0C3I
+r/KEQqF0b5YkUJ/HB7FjrLF00wwtoTAG/SuasQ1FyvWou6KMdoepXgfHlWhy+rGG
+5qqjHEAN+pM4Pacy6g7JRSX1o78Zra0LSYyXbxKxkIO94EQSMhMf4qE9pDafj1TO
+EMS6jDJZlRXPQ+oE3Hdgnh63
+=MLGU
+-----END PGP SIGNATURE-----

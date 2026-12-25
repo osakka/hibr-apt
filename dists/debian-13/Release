@@ -1,0 +1,10 @@
+Origin: hibr
+Label: hibr
+Suite: debian-13
+Codename: debian-13
+Date: Fri, 25 Dec 2026 03:01:48 +0000
+Architectures: all amd64
+Components: main
+SHA256:
+ 064a4616ffd467f2812e734e8172be0ba6556e50921fbbc40b3b46126ab0c425             7175 main/binary-all/Packages
+ 44a3a7a59502f86adc505dae96c2092860fcb44ebd249c3651d97b6fa50cbe78            57196 main/binary-amd64/Packages
