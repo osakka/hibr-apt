@@ -2,10 +2,10 @@ Origin: hibr
 Label: hibr
 Suite: stable
 Codename: stable
-Date: Fri, 25 Dec 2026 03:01:00 +0000
+Date: Fri, 25 Dec 2026 15:01:05 +0000
 Architectures: all amd64
 Components: main
 Description: hibr, a small, fast shell
 SHA256:
  980c54d9e7b56e79fbcab051455509778fe3433da92ef2bc7a5b1f13c7f4494c             7175 main/binary-all/Packages
- 0f070e7162165d824396d6884f3c13c9d4b884c3c5a810d88b472752207224f9            61962 main/binary-amd64/Packages
+ 2753de08e3c37fd3504f5f25cf55c24478069b869505fe2c3582ba2f2696430a            61962 main/binary-amd64/Packages

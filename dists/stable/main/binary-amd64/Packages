@@ -350,24 +350,6 @@ Description: headers, shared sources and test harness for hibr modules
  build/mods pointing at the installed shell and modules.
 
 Package: hibr-dev
-Version: 0.99.621-1~deb12
-Architecture: amd64
-Maintainer: osakka <osakka@gmail.com>
-Installed-Size: 136
-Depends: hibr (= 0.99.621-1~deb12)
-Section: devel
-Priority: optional
-Homepage: https://github.com/osakka/hibr
-Filename: pool/main/h/hibr-dev/hibr-dev_0.99.621-1~deb12_amd64.deb
-Size: 36376
-SHA256: b7d22519e3d71c186063e8a14e79a13eda444ea54172fdbf11b50f8d6a397744
-Description: headers, shared sources and test harness for hibr modules
- What a module built outside the hibr tree needs, under
- /usr/share/hibr/src laid out as its HIBR_SRC expects: include/hibr.h,
- the shared module sources in mods/, tests/screen.py, and build/hibr and
- build/mods pointing at the installed shell and modules.
-
-Package: hibr-dev
 Version: 0.99.622-1~deb12
 Architecture: amd64
 Maintainer: osakka <osakka@gmail.com>
@@ -397,6 +379,24 @@ Homepage: https://github.com/osakka/hibr
 Filename: pool/main/h/hibr-dev/hibr-dev_0.99.623-1~deb12_amd64.deb
 Size: 36362
 SHA256: a86fce3a108e4c4ff46da3bf2f80dfcdcf80cfb6d279dc83011201b0c1e0cff0
+Description: headers, shared sources and test harness for hibr modules
+ What a module built outside the hibr tree needs, under
+ /usr/share/hibr/src laid out as its HIBR_SRC expects: include/hibr.h,
+ the shared module sources in mods/, tests/screen.py, and build/hibr and
+ build/mods pointing at the installed shell and modules.
+
+Package: hibr-dev
+Version: 0.99.624-1~deb12
+Architecture: amd64
+Maintainer: osakka <osakka@gmail.com>
+Installed-Size: 136
+Depends: hibr (= 0.99.624-1~deb12)
+Section: devel
+Priority: optional
+Homepage: https://github.com/osakka/hibr
+Filename: pool/main/h/hibr-dev/hibr-dev_0.99.624-1~deb12_amd64.deb
+Size: 36364
+SHA256: 6cacf3f9cee903404f49c27450f846f11b555d4690b96f96d15e303ba463f131
 Description: headers, shared sources and test harness for hibr modules
  What a module built outside the hibr tree needs, under
  /usr/share/hibr/src laid out as its HIBR_SRC expects: include/hibr.h,
@@ -797,35 +797,6 @@ Description: small, fast shell that runs the bash you already write
  catalogue, and `catalogue install apps/` fetches all of them at once.
 
 Package: hibr
-Version: 0.99.621-1~deb12
-Architecture: amd64
-Maintainer: osakka <osakka@gmail.com>
-Installed-Size: 8804
-Depends: libc6 (>= 2.35)
-Recommends: libpng16-16t64 | libpng16-16, libturbojpeg0, pkexec, libdbus-1-3, hibr-vault
-Suggests: libssl3 | libssl1.1, libargon2-1, libavformat62 | libavformat61 | libavformat60 | libavformat59, xvfb, libpoppler-glib8, libldap2 | libldap-2.5-0, libpq5, blit-compositor (>= 0.3.74)
-Conflicts: pleaser
-Breaks: hibr-retro (<< 0.1.8), hibr-browser (<< 0.5.29), longwire (<< 0.5.40), blit (<< 0.3.74)
-Section: shells
-Priority: optional
-Homepage: https://github.com/osakka/hibr
-Filename: pool/main/h/hibr/hibr_0.99.621-1~deb12_amd64.deb
-Size: 2583870
-SHA256: 6dffd229312010bc181efeaed7da3702072956d378685e5905216f7bf0f7c985
-Description: small, fast shell that runs the bash you already write
- hibr runs a large subset of bash -- variables, quoting, functions,
- pipelines, redirections, arrays, traps, job control -- in a small, fast
- binary, and adds nested maps, JSON that keeps its types, regex capture,
- typed function signatures, results returned without a fork, declared
- command-line arguments, native TCP, TLS and Unix sockets, and modules
- loaded on demand. It includes a lint (--explain), a dry run (--plan), an
- agent mode, and a text-mode desktop with its own apps.
- .
- The desktop here is everything that manages or reports on it and
- nothing that opens anything of yours: the applications come from the
- catalogue, and `catalogue install apps/` fetches all of them at once.
-
-Package: hibr
 Version: 0.99.622-1~deb12
 Architecture: amd64
 Maintainer: osakka <osakka@gmail.com>
@@ -870,6 +841,35 @@ Homepage: https://github.com/osakka/hibr
 Filename: pool/main/h/hibr/hibr_0.99.623-1~deb12_amd64.deb
 Size: 2584090
 SHA256: 633d071b5b726d3ba4b1dc6ccc874386e8ea771f8ea7b253fc9645ac8b430461
+Description: small, fast shell that runs the bash you already write
+ hibr runs a large subset of bash -- variables, quoting, functions,
+ pipelines, redirections, arrays, traps, job control -- in a small, fast
+ binary, and adds nested maps, JSON that keeps its types, regex capture,
+ typed function signatures, results returned without a fork, declared
+ command-line arguments, native TCP, TLS and Unix sockets, and modules
+ loaded on demand. It includes a lint (--explain), a dry run (--plan), an
+ agent mode, and a text-mode desktop with its own apps.
+ .
+ The desktop here is everything that manages or reports on it and
+ nothing that opens anything of yours: the applications come from the
+ catalogue, and `catalogue install apps/` fetches all of them at once.
+
+Package: hibr
+Version: 0.99.624-1~deb12
+Architecture: amd64
+Maintainer: osakka <osakka@gmail.com>
+Installed-Size: 8808
+Depends: libc6 (>= 2.35)
+Recommends: libpng16-16t64 | libpng16-16, libturbojpeg0, pkexec, libdbus-1-3, hibr-vault
+Suggests: libssl3 | libssl1.1, libargon2-1, libavformat62 | libavformat61 | libavformat60 | libavformat59, xvfb, libpoppler-glib8, libldap2 | libldap-2.5-0, libpq5, blit-compositor (>= 0.3.74)
+Conflicts: pleaser
+Breaks: hibr-retro (<< 0.1.8), hibr-browser (<< 0.5.29), longwire (<< 0.5.40), blit (<< 0.3.74)
+Section: shells
+Priority: optional
+Homepage: https://github.com/osakka/hibr
+Filename: pool/main/h/hibr/hibr_0.99.624-1~deb12_amd64.deb
+Size: 2585094
+SHA256: b01ea27c1eb313bf97d8df7431025667b9590aa0bfe42a602c67db02833fdcae
 Description: small, fast shell that runs the bash you already write
  hibr runs a large subset of bash -- variables, quoting, functions,
  pipelines, redirections, arrays, traps, job control -- in a small, fast
