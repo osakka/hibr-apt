@@ -5,27 +5,27 @@ Origin: hibr
 Label: hibr
 Suite: stable
 Codename: stable
-Date: Fri, 25 Dec 2026 22:31:44 +0000
+Date: Sat, 26 Dec 2026 01:15:59 +0000
 Architectures: all amd64
 Components: main
 Description: hibr, a small, fast shell
 SHA256:
  980c54d9e7b56e79fbcab051455509778fe3433da92ef2bc7a5b1f13c7f4494c             7175 main/binary-all/Packages
- cde21249b1e8c7554671ce8095d81969ed4e31f1f83f044f9fce2b2c58e24dc4            63003 main/binary-amd64/Packages
+ dffa36e8175f5c14013a219cfc5a25e947d79445ecd8af389966d1935bd7eec0            63003 main/binary-amd64/Packages
 -----BEGIN PGP SIGNATURE-----
 
-iQJPBAEBCAA5FiEEe5XHiSLI+l77iVdhtooj9iG2PisFAmsu7tEbFIAAAAAABAAO
-bWFudTIsMi41KzEuMTIsMiwyAAoJELaKI/Yhtj4rFsYQAMMjnGmoO35LlDB+VyJw
-SLgkUrpZRm7P5ih8pW7zeLxr4ccIO+RCwHNpB+f0ZWLt/0s3eHEHkezaVXb79IGC
-vXd0FHoB2wJbHlxswOSF0pfiaBLWvWEAapqQMa1FoBK+3Pdh1goa6dzWsfh/vm39
-ZCuSJb5kVvccsbhYGwqWvJQrenTsmsz5sXW2eQYe0Z0KUq2gs6H2AwbvtSx4Wfgb
-OksA73pYhpVdOm83MD17eeFlxAUpoLr+EAa9jm1utCTTMhvc9RxsDqt5KH4aSahb
-VswUrVJy3BNjHA05leA9rHO8uwjUDl0mUpwTn+8qjBvPk4gwWiqfpOzx+zvQ+rGk
-oZTcknmHk2Xy/89MIjsx8QBuokAk+WvFXY4/VXYcD/4MX3oWnno4xVy+WvEMBrzA
-/QwPxXnVVX+ktLlkTseHKwa4nIngC2Tr7NtxqmYmphEcneNdK8tmMhGXTLW2VOOO
-Q/lBFfbbT/w50cj0vssizsTFdR3A0ZVG9G4ioy7FFTMtxFhP6kc22SVEz/KzjngG
-3FXrGgtB/jv1CTzctzUVwDAObpUgGtmyOzSjhJwWm/I4S2NkVQcw1EDFywe+KtrI
-iBCWsxIiaQpYoPCwa9i6xXS/NYrSjhg33zhsUht2YI2ayWjETKRUtjvPHqjZq9ha
-8fI5/2GLGPvk2VdbmXWlNdEB
-=tEkU
+iQJPBAEBCAA5FiEEe5XHiSLI+l77iVdhtooj9iG2PisFAmsvFU8bFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMiwyAAoJELaKI/Yhtj4r+ZQP+wZ8a/SuSm6Wxy9AzLlq
+36c5/9eWoi5Bym8OtQEMu+O1OxpXYiYImINPof8ZbmWxurI2GEmG5feYkh9vzuxT
+9wbhCNClXPiagYLxyumfkhWVCjKavmbjnoVyAQeuyM4AJ0g71Uw3RU2S5wYJRDdc
+KPwwxr3TEw9CVz43ANkiOnhiHR5khlHj5JZVD2rEI6e96kVMf70ITUSeOznpRZPp
+D1bTODMWjgIwKChgviv+sVH6jzzUcymZktNQOGW8c2dNKJsdlkbpJ72/EWaAUImv
+PrN3dnVYXuhhaEw5lyOula2He/9noYNvjYrtQmbFi8WZ96FJgJj2BbxtIojW7nxc
+Hmql4d21753hmYfocbYWaqJQHWbCi/ppsVKz+2I4bJqz06jYqf3Cxb2HmfBDFeCh
+pTmo+iiVsk/kVVS/TPzWMwlF3b0af5IwnD2AEeT4bqcFs7wRw+aZdpnwMFDAiJ6t
+CQgroOLOl1FCCeIwiXPcYS7xcjOZqtRn4x2uBoUTgeDaxz6+ADSNfoyTr1/o4Up7
+m3cdVksAPs+7Hans6E5SVOX4oJWBtE0qoMqLCYfcq68l1Dz+HxM/h08GDt3Rlt9K
+DQ0EM3Mc5WifOxtGqgzlgD86x+2kXy+V6SVjwZExzukvvjdhly+vS6wdojiAJ/lW
+zHW/hUjajTuLAhFeJawsWaSb
+=j3tD
 -----END PGP SIGNATURE-----
