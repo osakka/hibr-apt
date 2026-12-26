@@ -79,6 +79,24 @@ Description: Blit's Wayland compositor for programs in Hibr windows
  Blit's keymap (ADR 0228). With Xwayland, recommended, it runs X11
  programs too, as their window manager.
 
+Package: blit-compositor
+Version: 0.3.153-1~deb13
+Section: x11
+Priority: optional
+Architecture: amd64
+Maintainer: ITD Labs <itdlabs@localhost>
+Depends: blit (= 0.3.153-1~deb13), libc6 (>= 2.38), libwayland-server0 (>= 1.17.93), libxkbcommon0 (>= 0.5.0), libxcb1, libxcb-composite0, libxcb-xfixes0, libxcb-res0 (>= 1.10), libxcb-randr0 (>= 1.3)
+Recommends: xwayland
+Filename: pool/main/b/blit-compositor/blit-compositor_0.3.153-1~deb13_amd64.deb
+Size: 157644
+SHA256: 8e245f225e3a000dba4cbc71cdc5254a68679cfcba33aa188a196beedc0c1401
+Description: Blit's Wayland compositor for programs in Hibr windows
+ blit-compositor is the Wayland compositor for the programs of one Blit
+ desktop session: each window is a picture on Blit's frame channel, placed
+ and sized by the desktop, with keyboard and mouse straight from Blit and
+ Blit's keymap (ADR 0228). With Xwayland, recommended, it runs X11
+ programs too, as their window manager.
+
 Package: blit
 Architecture: amd64
 Version: 0.3.149-1
@@ -166,6 +184,27 @@ Replaces: steamer, blit-gamescope
 Filename: pool/main/b/blit/blit_0.3.152-1~deb13_amd64.deb
 Size: 20230204
 SHA256: 0fe8a7fc2413fc4d6614123a20c0e0e7dd5e1f638568107094c92ed3973852e6
+Description: API-driven native KMS text display server
+ Blit provides a text-first display server with one terminal surface per
+ physical display or pane, HTTP control, streaming, and Hibr integration.
+ Hibr is kept as an explicit external integration because its package and
+ desktop session are maintained separately.
+
+Package: blit
+Version: 0.3.153-1~deb13
+Section: misc
+Priority: optional
+Architecture: amd64
+Maintainer: ITD Labs <itdlabs@localhost>
+Depends: libc6 (>= 2.38), libdrm2 (>= 2.4.112), zlib1g (>= 1:1.1.4), libfreetype6 (>= 2.12.1), libharfbuzz0b (>= 6.0.0), libxkbcommon0 (>= 1.5.0), xkb-data, libx11-data, adduser
+Recommends: hibr-ime-arabizi (>= 0.1.5)
+Suggests: hibr, blit-compositor
+Breaks: hibr (<< 0.99.482), blit-compositor (>> 0.3.153-1~deb13)
+Conflicts: steamer, blit-gamescope
+Replaces: steamer, blit-gamescope
+Filename: pool/main/b/blit/blit_0.3.153-1~deb13_amd64.deb
+Size: 20238460
+SHA256: ac02be93cc0098dfc845dccb1c9ddeb948ab1fb649072a0190d120d68aaa56cb
 Description: API-driven native KMS text display server
  Blit provides a text-first display server with one terminal surface per
  physical display or pane, HTTP control, streaming, and Hibr integration.
