@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Origin: hibr
+Label: hibr
+Suite: stable
+Codename: stable
+Date: Fri, 01 Jan 2027 08:53:48 +0000
+Architectures: all amd64
+Components: main
+Description: hibr, a small, fast shell
+SHA256:
+ 980c54d9e7b56e79fbcab051455509778fe3433da92ef2bc7a5b1f13c7f4494c             7175 main/binary-all/Packages
+ aeb56a7d365e7142c19b47936127f24cf452e20f45c1d101ae09ab622d3c0c96            70421 main/binary-amd64/Packages
+-----BEGIN PGP SIGNATURE-----
+
+iQJPBAEBCAA5FiEEe5XHiSLI+l77iVdhtooj9iG2PisFAms3aZwbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMiwyAAoJELaKI/Yhtj4rtVEP/3tzwVg+/Oy02evAIJyW
+cxAtC4b+9oFys8GDa2yx+TGt1em/QUg74NmoMqvyzUYvy/BDKLfdLvQKgCEDFEEO
+uu2MlFH8SM54ohbhLq4zKrQ9ckST9b0SjWzFNBfI5/f6knw9+mo9avlUiEcSX0PE
+6NpIxTOLZfyrvZ3ZiH0MDVQU79dXnhg5cgai3sqOy2wSwM2kIBA9y8iYVI+r2psL
+lNgDzPIEtV3bH4IpV4q+FXzRIrRkTemBzkD9Fp4NsRyCeh2AA5YKprfVnMQfDYUG
+5YmGuuZ4auepj3anb8AC1K/aVEgJ+fvo7q3NKy/UAN8FrlrvWERPdZa9+gwERcc4
+EgI7iutx074Nuc2GSRf93ViTb75XxbbIau0lIdbqY9Nspbc0KLUftvsj3g6Ewuzg
+eNWGQWy7DTE/yYUdS9fju8rB1uRAkdZlcLnFHetI8O+aPi5i+ld/Jtkryd+frrAC
+gQm8yz+tFCWIW6vZV+NOeRsCcKCmn4Ap6m+/5EJUd27cmeh4+SnVo/IGle9fom56
+BSYZZauoLIbZsjFlLOnhxTRwqKtnViYpc5Y2b7m3tTWU1lphuNPRmEl05ALSqsyl
+mzMO94L3URFqRMdQxMUN/lvhbsAF+lIOPSbZOpMdGcbDP278ZNsqKajS12oaudBm
+OfUPJ1U5QNDAif4pwCgalxiT
+=353e
+-----END PGP SIGNATURE-----
